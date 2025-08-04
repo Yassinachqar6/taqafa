@@ -1,0 +1,33 @@
+{
+  "header": {
+    "title": "Discover My Culture",
+    "stories": "Stories",
+    "questions": "Questions",
+    "map": "Map",
+    "videos": "Videos"
+  },
+  "stories": {
+    "title": "Personal Stories",
+    "addStory": "Add Your Story",
+    "formTitle": "Story Title",
+    "formCulture": "Culture/Country",
+    "formDescription": "Story Description",
+    "formAuthor": "Your Name",
+    "formImage": "Story Image",
+    "submit": "Submit"
+  },
+  "questions": {
+    "title": "Question of the Day",
+    "currentQuestion": "What is your favorite local dish?",
+    "placeholder": "Type your answer here...",
+    "submit": "Submit Answer"
+  },
+  "map": {
+    "title": "Cultures Map",
+    "instructions": "Click on the map to place a pin and add information about your culture",
+    "namePlaceholder": "Your Name",
+    "culturePlaceholder": "Your Culture",
+    "messagePlaceholder": "Short message about your culture",
+    "submit": "Save Location"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "header": {
+    "title": "تعرف على ثقافتي",
+    "stories": "القصص",
+    "questions": "الأسئلة",
+    "map": "الخريطة",
+    "videos": "الفيديوهات"
+  },
+  "stories": {
+    "title": "القصص الشخصية",
+    "addStory": "أضف قصتك",
+    "formTitle": "عنوان القصة",
+    "formCulture": "الثقافة/البلد",
+    "formDescription": "وصف القصة",
+    "formAuthor": "اسمك",
+    "formImage": "صورة القصة",
+    "submit": "إرسال"
+  },
+  "questions": {
+    "title": "سؤال اليوم",
+    "currentQuestion": "ما هو طبقك المحلي المفضل؟",
+    "placeholder": "اكتب إجابتك هنا...",
+    "submit": "إرسال الإجابة"
+  },
+  "map": {
+    "title": "خريطة الثقافات",
+    "instructions": "انقر على الخريطة لوضع دبوس وإضافة معلومات عن ثقافتك",
+    "namePlaceholder": "اسمك",
+    "culturePlaceholder": "ثقافتك",
+    "messagePlaceholder": "رسالة قصيرة عن ثقافتك",
+    "submit": "حفظ الموقع"
+  }
+}
